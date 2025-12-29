@@ -1,0 +1,1 @@
+# Mahalle-Bazl-Risk-ve-Kira-Analizi
